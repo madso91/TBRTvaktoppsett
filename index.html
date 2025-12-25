@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vaktseddel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Vaktseddel</h1>
+<p>Dra navn inn i roller. Samme navn kan brukes flere ganger.</p>
+
+<section>
+  <h2>Navneliste</h2>
+  <div id="pool" class="container"></div>
+</section>
+
+<section>
+  <h2>Tango 1.1</h2>
+  <div class="role" data-role="Leder">Leder</div>
+  <div class="role" data-role="Sjåfør">Sjåfør</div>
+  <div class="role" data-role="Røykdykker">Røykdykker</div>
+</section>
+
+<button onclick="generatePDF()">Generer PDF</button>
+
+<script src="app.js"></script>
+</body>
+</html>
